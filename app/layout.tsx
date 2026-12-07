@@ -1,22 +1,10 @@
-/**
- * @file app/layout.tsx
- * @description Root Next.js App Router layout for the reimagined InteractUp digital ecosystem.
- * Establishes high-contrast obsidian dark mode, clean typography, and SEO metadata.
- */
-
 import type { Metadata } from 'next';
-import { Inter } from 'next/font/google';
 import './globals.css';
 
-const inter = Inter({
-  subsets: ['latin'],
-  display: 'swap',
-});
-
 export const metadata: Metadata = {
-  title: 'InteractUp — National Youth Leadership, Public Speaking & Innovation Ecosystem',
+  title: 'InteractUp — Fearless Public Speaking & Youth Leadership Ecosystem',
   description:
-    'Reimagined digital ecosystem for InteractUp: Multi-stakeholder platform empowering 5,000+ students, 45+ colleges, brands, and international youth summits.',
+    'Pan-India youth leadership movement across 45+ campus chapters and 5,000+ student builders. Conquer stage fear, build non-transactional circles, and unlock verified career credentials.',
 };
 
 export default function RootLayout({
@@ -25,10 +13,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark scroll-smooth">
-      <body
-        className={`${inter.className} min-h-screen bg-[#09090B] text-white antialiased selection:bg-amber-400 selection:text-zinc-950`}
-      >
+    <html lang="en">
+      <head>
+        <link rel="preconnect" href="https://api.fontshare.com" crossOrigin="anonymous" />
+        <link
+          href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@400,500,700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body className="antialiased selection:bg-black selection:text-[#ffe17c]">
         {children}
       </body>
     </html>

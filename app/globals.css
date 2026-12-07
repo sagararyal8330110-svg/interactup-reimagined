@@ -1,26 +1,139 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --nb-yellow: #ffe17c;
+  --nb-charcoal: #171e19;
+  --nb-sage: #b7c6c2;
+  --nb-white: #ffffff;
+  --nb-black: #000000;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: #ffe17c;
+  color: #000000;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Satoshi', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 500;
+  overflow-x: hidden;
+}
+
+.font-cabinet {
+  font-family: 'Cabinet Grotesk', 'Space Grotesk', sans-serif;
+}
+
+.font-satoshi {
+  font-family: 'Satoshi', 'Plus Jakarta Sans', sans-serif;
+}
+
+/* 32px x 32px radial dot pattern (10% opacity) on primary yellow backgrounds */
+.bg-yellow-dots {
+  background-color: #ffe17c;
+  background-image: radial-gradient(rgba(0, 0, 0, 0.1) 1.75px, transparent 1.75px);
+  background-size: 32px 32px;
+}
+
+/* Outlined display keyword */
+.text-stroke-black {
+  -webkit-text-stroke: 2px #000000;
+  color: transparent;
+}
+
+/* Hard offset shadows (strict 0px blur) */
+.shadow-nb-4 {
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.shadow-nb-8 {
+  box-shadow: 8px 8px 0px 0px #000000;
+}
+
+.shadow-nb-12 {
+  box-shadow: 12px 12px 0px 0px #000000;
+}
+
+/* Neo-Brutalist Push Buttons (max border-radius: 12px / 0.75rem) */
+.nb-push-black {
+  background-color: #000000;
+  color: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 0.75rem;
+  box-shadow: 8px 8px 0px 0px #000000;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    background-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.nb-push-black:hover {
+  transform: translate(4px, 4px);
+  box-shadow: 4px 4px 0px 0px #000000;
+}
+
+.nb-push-black:active {
+  transform: translate(8px, 8px);
+  box-shadow: 0px 0px 0px 0px #000000;
+}
+
+.nb-push-white {
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid #000000;
+  border-radius: 0.75rem;
+  box-shadow: 4px 4px 0px 0px #000000;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    background-color 0.15s ease;
+}
+
+.nb-push-white:hover {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px #000000;
+  background-color: #b7c6c2;
+}
+
+.nb-push-yellow {
+  background-color: #ffe17c;
+  color: #000000;
+  border: 2px solid #000000;
+  border-radius: 0.75rem;
+  box-shadow: 4px 4px 0px 0px #000000;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.nb-push-yellow:hover {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px 0px #000000;
+}
+
+/* Asymmetric Testimonial Card Corners (TR & BL 24px, TL & BR 2px) */
+.nb-testimonial-card {
+  border-top-right-radius: 1.5rem;
+  border-bottom-left-radius: 1.5rem;
+  border-top-left-radius: 2px;
+  border-bottom-right-radius: 2px;
+}
+
+/* Infinite linear marquee */
+@keyframes nb-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-nb-marquee {
+  display: flex;
+  width: max-content;
+  animation: nb-marquee 32s linear infinite;
+}
+
+.animate-nb-marquee:hover {
+  animation-play-state: paused;
 }
