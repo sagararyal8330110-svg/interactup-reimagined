@@ -183,7 +183,7 @@ export default function InteractUpNeoBrutalistPage() {
               <p className="font-satoshi text-lg sm:text-xl font-medium text-black max-w-xl leading-relaxed">
                 You don&apos;t have to be great to start, but you have to start to be great.
                 Conquer stage fear, join 100% free wellness &amp; casing circles, and build
-                lifelong peer fellowships across 5,000+ ambitious student builders[cite: 6].
+                lifelong peer fellowships across 5,000+ ambitious student builders.
               </p>
 
               {/* CTA Group */}
@@ -655,7 +655,7 @@ export default function InteractUpNeoBrutalistPage() {
                 </h3>
                 <p className="font-satoshi text-sm font-medium text-[#b7c6c2] leading-relaxed mb-6">
                   Sponsor national case competitions, run high-signal campus activations across
-                  5,000+ builders, and recruit vetted student leaders[cite: 6].
+                  5,000+ builders, and recruit vetted student leaders.
                 </p>
               </div>
               <a
@@ -889,7 +889,7 @@ export default function InteractUpNeoBrutalistPage() {
           </div>
 
           <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#b7c6c2]">
-            <p>© 2026 InteractUp Community. Reimagined for the InteractUp Nexus National Hackathon[cite: 5, 6].</p>
+            <p>© 2026 InteractUp Community. Reimagined for the InteractUp Nexus National Hackathon.</p>
             <p className="font-bold text-[#ffe17c]">
               Built with Next.js • TypeScript • Tailwind CSS • Three.js
             </p>
