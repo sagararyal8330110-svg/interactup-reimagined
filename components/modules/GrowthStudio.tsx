@@ -19,7 +19,7 @@ import {
   Compass,
   Copy,
   Flame,
-  Linkedin,
+  Share2,
   Lock,
   RotateCcw,
   ShieldCheck,
@@ -54,7 +54,7 @@ const STUDIO_TABS: {
   icon: React.ComponentType<{ className?: string }>;
 }[] = [
   { id: 'streak', label: 'Certificate Streak Ladder', shortLabel: 'Streak Ladder', icon: Flame },
-  { id: 'linkedin', label: 'LinkedIn Post Builder', shortLabel: 'LinkedIn Builder', icon: Linkedin },
+  { id: 'linkedin', label: 'LinkedIn Post Builder', shortLabel: 'LinkedIn Builder', icon: Share2 },
   { id: 'matchmaker', label: 'Find Your Perfect Circle', shortLabel: 'Circle Quiz', icon: Compass },
   {
     id: 'committee',
